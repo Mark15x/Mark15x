@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Mark 👋
 
-<!--
-**Mark15x/Mark15x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently learning software development and working on building real projects.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- To-Do App (JavaScript)  
+- Bookstore Page (HTML/CSS)  
+- Pizza Recipe Website  
+
+## About me
+
+I'm highly motivated to start a career as a software developer and continuously improve my skills by building practical projects.
